@@ -19,7 +19,7 @@ Java has specific code structures to facilitate each OOP principle.
 -concept of generic to specific
 
 ## Abstraction
-# # Java Interfaces (and abstract classes)
+### Java Interfaces (and abstract classes)
 -hide complexity, only show what is needed
 -no method implementation, only method signatures
 -defines a contract or specifications that a class (that implements it) must follow
@@ -30,9 +30,9 @@ implements OrderInterface)
 -Java doesnt have multiple inheritance, but you can implement numerous interfaces
 
 ## Polymorphism
-# Method Overloading
+### Method Overloading
 methods with same name but different parameter lists
-# Method Overidding
+### Method Overidding
 methods with same name and same parameter list
 when a child implements method with same signature from parent class
 
