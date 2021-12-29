@@ -11,7 +11,7 @@ Java has specific code structures to facilitate each OOP principle.
 -add access modifiers aka "getters" and "setters"
 
 
-# ## Java Inheritance
+## Java Inheritance
 -Give objects parent/child relationships, known as Superclass and SubClass
 -child objects "inherit" properties from parent object, **uses the Java extend keyword**
 -no multiple inheritance in Java, but subclasses can be a parent class for another subclass (multilevel)
