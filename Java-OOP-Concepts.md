@@ -7,14 +7,13 @@ Java has specific code structures to facilitate each OOP principle a few of whic
 * Encapsulation **protects the data** from being left in an invalid state (like a pill capsule protects its drug contents)
 * **Obtain by making all data private and creating "getters" and "setters"**
 * Method chaining from constructors and setters
-* Examples: Person, Order,
+* Examples: Person, Order, ?
 
 ## Inheritance
 * Give objects parent/child relationships, known as Superclass and SubClass
 * Child objects "inherit" properties from parent object, **uses the Java extend keyword**
 * No multiple inheritance in Java, but subclasses can be a parent class for another subclass (multilevel)
 * Promote code reusability 
-
 
 ## Abstraction
 ### Java Interfaces (and abstract classes)
@@ -23,16 +22,25 @@ Java has specific code structures to facilitate each OOP principle a few of whic
 * Defines a contract or specifications that a class (that implements it) must follow
 * **Interfaces use java keywords interface and implements** (i.e. public interface OrderInterface and PrintOrder 
 * implements OrderInterface)
-* **Abstract classes use the keyword abstract (i.e. public abstract class OrderClass)
+* **Abstract classes use the keyword abstract **(i.e. public abstract class OrderClass)
 * Interface (total abstraction) vs abstract class (partial abstraction, abstract class can have method implementation)
 * Java doesn't have multiple inheritance, but you can implement numerous interfaces
 
 ## Polymorphism
+In Java polymorphism refers to methods with the same name taking on different forms(execution paths).  The execution path is determined either by type of the object or the number of parameters.  
 ### Method Overloading
+* Static polymorphism
 * Methods with same name but different parameter lists
-### Method Overidding
+### Method Overriding
+* Dynamic polymorphism
 * Methods with same name and same parameter list
 * When a child implements method with same signature from parent class
+
+## Common technical interview questions: 
+* What is the difference between an Abstract class and an Interface? 
+* Does Java support multiple inheritance? 
+* What is polymorphism?
+* How does Java support polymorphism? 
 
 
 
