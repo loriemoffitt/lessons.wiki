@@ -7,6 +7,7 @@ Java has specific code structures to facilitate each OOP principle, a few of whi
 * Encapsulation **protects the data** from being left in an invalid state (like a pill capsule protects its drug contents)
 * **Obtain by making all data private and creating "getters" and "setters"**
 * Method chaining from constructors and setters
+* How to make a read only data? Write only data? 
 * Examples: Person, Order, ?
 
 ## Inheritance
