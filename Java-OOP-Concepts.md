@@ -2,7 +2,7 @@ Presenting Java OOP concepts that are frequently discussed during interviews
 OOP improves code reuse and readability
 Java has specific code structures to facilitate each OOP principle. 
 
-## # Java Encapsulation
+## Java Encapsulation
 -an object has data and operations that manipulate that data
 -encapsulation protects the data from being left in an invalid state
 -**obtain by making all data private and creating "getters" and "setters"**
