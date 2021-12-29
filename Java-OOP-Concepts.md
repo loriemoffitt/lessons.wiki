@@ -29,18 +29,19 @@ Java has specific code structures to facilitate each OOP principle, a few of whi
 ## Polymorphism
 In Java polymorphism refers to methods with the same name taking on different forms(execution paths).  The execution path is determined either by type of the object or the number of parameters.  
 ### Method Overloading
-* Static polymorphism
+* Static polymorphism (at compile time)
 * Methods with same name but different parameter lists
 ### Method Overriding
-* Dynamic polymorphism
+* Dynamic polymorphism (a run time)
 * Methods with same name and same parameter list
-* When a child implements method with same signature from parent class
+* When a child or subclass implements a method with same name and parameter list from parent class
 
 ## Common technical interview questions: 
 * What is the difference between an Abstract class and an Interface? 
 * Does Java support multiple inheritance? 
 * What is polymorphism?
 * How does Java support polymorphism? 
+* How is encapsulation achieved in Java?
 
 
 
