@@ -3,8 +3,8 @@
 * From class with main method run->debug
 * Debug window and icon navigation 
 * Setting breakpoints
-* * 	where to set them? 
-* * 	view all breakpoints
+** 	where to set them? 
+** 	view all breakpoints
 * Stepping thru the program
 * * 	Stepping into
 * * 	Stepping over
