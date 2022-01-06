@@ -9,6 +9,8 @@
 * Debug window and icon navigation 
 * Setting breakpoints
   * Where to set them? 
+  * Breakpoint conditions
+  * enable/disable
   * View all breakpoints
 * Stepping thru the program
   * Stepping into
