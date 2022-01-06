@@ -1,9 +1,10 @@
 ### Debugging Java Code with IntelliJ
 
 * Why debug ? 
-  *fix bugs
-  *Analise new code
-  *change execution on the fly
+  * fix bugs
+  * Analise new code
+  * change execution on the fly
+  * add logging
 * From class with main method run->debug
 * Debug window and icon navigation 
 * Setting breakpoints
