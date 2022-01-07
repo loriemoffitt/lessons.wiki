@@ -6,11 +6,17 @@
   - to uppercase/lowercase
   - end/begining of line
   - multiline select
+  - move cursor whole word
+  - creating your own
 - intelli-j shortcuts
+  - Ctl-/ line comment
+  - Ctl-click on method 
   - find in files
   - run/debug
   - step over/step out
+  - format code
+  - indent/un-indent
 - Tools
-- Don't reinvent the wheel
-  - free packages
-  - purchased packages
+ - screen capture
+ - Postman
+ -
