@@ -1,12 +1,16 @@
-### Becoming an Efficient Programmer
-## keyboard shortcuts
- # copy/paste
-  # to uppercase/lowercase
-  # end/begining of line
-  # multiline select
- # intelli-j shortcuts
-  # find in files
-  # run/debug
-   # step over/step out
--ide shortcuts
--
+# Becoming an Efficient Programmer
+- Benefits
+  - more productive
+- keyboard shortcuts
+  - copy/paste
+  - to uppercase/lowercase
+  - end/begining of line
+  - multiline select
+- intelli-j shortcuts
+  - find in files
+  - run/debug
+  - step over/step out
+- Tools
+- Don't reinvent the wheel
+  - free packages
+  - purchased packages
