@@ -1,4 +1,4 @@
-* Inventory dataset example (
+* Inventory dataset example ([vendor_inventory.](https://github.com/loriemoffitt/lessons/wiki/Vendor-Inventory-List-Attributes))
 * Understanding Relationships between data
    * 1 to 1
    * 1 to many
