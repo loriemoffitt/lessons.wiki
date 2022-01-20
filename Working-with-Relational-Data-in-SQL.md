@@ -1,4 +1,4 @@
-* Inventory dataset example
+* Inventory dataset example (
 * Understanding Relationships between data
    * 1 to 1
    * 1 to many
