@@ -1,4 +1,5 @@
 * Inventory dataset example ([vendor_inventory_attributes.txt](https://github.com/loriemoffitt/lessons/blob/main/vendor_inventory_attributes.txt))
+([vendor_inventory.xls](https://github.com/loriemoffitt/lessons/blob/main/vendor_inventory_upload.xlsx))
 * Understanding Relationships between data
    * 1 to 1
    * 1 to many
