@@ -24,7 +24,7 @@
     * aggregates
     * case
 * Stored Procedures
-
+* Triggers
   
 
  
