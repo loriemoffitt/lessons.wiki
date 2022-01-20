@@ -9,6 +9,10 @@
   * Foreign Keys
   * Composite Key
 * Modeling relational data
+  * ER Diagram
+  * Tools
+    * ERWin
+    * Toad
 * Database Definition Language (DDL)
   * Creating tables
   * Creating keys
@@ -25,6 +29,7 @@
     * case
 * Stored Procedures
 * Triggers
+* Views
   
 
  
