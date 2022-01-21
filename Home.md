@@ -1,3 +1,4 @@
 * [Java OOP Concepts](Java-OOP-Concepts)
 * [Java Debugging with IntelliJ](Java-Debugging-with-IntelliJ)
 * [Working with Relational Data in SQL](Working-with-Relational-Data-in-SQL)
+[Efficient Programming Tips](Efficient-Programming)
