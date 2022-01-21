@@ -3,4 +3,5 @@
 * [Working with Relational Data in SQL](Working-with-Relational-Data-in-SQL)
 * [Efficient Programming Tips](Efficient-Programming)
 * [Essential Diagrams for Software Programmers](Essential-Diagrams-for-Software-Programmers)
+* [Logging](Logging)
 
