@@ -4,4 +4,6 @@
 * [Efficient Programming Tips](Efficient-Programming)
 * [Essential Diagrams for Software Programmers](Essential-Diagrams-for-Software-Programmers)
 * [Logging](Logging)
+* [Regular Expressions](Regular-Expressions)
+* [Agile Development with SCRUM](Agile-Development-with-SCRUM)
 
