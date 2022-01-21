@@ -1,2 +1,3 @@
 * [Java OOP Concepts](Java-OOP-Concepts)
-* [Java Debugging with IntelliJ](https://github.com/loriemoffitt/lessons/wiki/Java-Debugging-with-IntelliJ)
+* [Java Debugging with IntelliJ](Java-Debugging-with-IntelliJ)
+* [Working with Relational Data in SQL](Working-with-Relational-Data-in-SQL)
