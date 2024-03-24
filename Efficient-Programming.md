@@ -1,4 +1,3 @@
-# Becoming an Efficient Programmer
 - Benefits
   - more productive
 - keyboard shortcuts
