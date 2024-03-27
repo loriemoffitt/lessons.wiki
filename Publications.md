@@ -6,6 +6,4 @@
 
 [Fault-tolerant extensible approach to improving spectral analysis throughput via parallel/distributed processing](https://ui.adsabs.harvard.edu/abs/2002SPIE.4725..372R/abstract)
 
-[Fault-tolerant extensible approach to improving spectral analysis throughput via parallel/distributed processing](https://ui.adsabs.harvard.edu/abs/2002SPIE.4725..372R/abstract)
-
 [3 Moves That Will Help You Hire Women in STEM](https://switchthefuture.com/2018/08/01/3-moves-that-will-help-you-hire-women-in-stem/)
