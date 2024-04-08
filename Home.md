@@ -1,0 +1,1 @@
+* [3 Moves That Will Help You Hire Women in STEM](https://switchthefuture.com/2018/08/01/3-moves-that-will-help-you-hire-women-in-stem/)
