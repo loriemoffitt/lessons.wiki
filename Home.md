@@ -16,3 +16,5 @@ Lessons
 * [Regular Expressions](Regular-Expressions)
 * [Agile Development with SCRUM](Agile-Development-with-SCRUM)
 
+Examples
+* [MongoDB Java Example](https://github.com/loriemoffitt/MongoDBJavaExample)
