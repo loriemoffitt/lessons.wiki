@@ -16,6 +16,7 @@
   - format code
   - indent/un-indent
 - Tools
+  - ide
   - screen capture
   - Postman
  
