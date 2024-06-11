@@ -1,4 +1,4 @@
-Connect to MongoDB with Java in IntelliJ
+# Connect to MongoDB with Java in IntelliJ
 
 Create a new Java Project in IntelliJ and use Maven Archetype. You can also change your GroupId to set your package structure. 
 
