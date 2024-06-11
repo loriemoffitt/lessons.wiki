@@ -1,4 +1,4 @@
-**Notes used during live help session **
+****Notes used during live help session ****
 
 Questions and discussion around OOP concepts are very common in technical interviews.  It is important to not only understand these core concepts but specifically how to apply them in Java. Object Oriented Programming has many benefits including improving code reuse and readability making code easier to maintain, modify and debug. 
 Java has specific code structures to facilitate each OOP principle, a few of which are outlined below.   
