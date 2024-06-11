@@ -1,3 +1,5 @@
+_**Notes used during live help session**_
+
 ### Debugging Java Code with IntelliJ
 
 * Why debug ? 
