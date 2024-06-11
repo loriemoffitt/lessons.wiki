@@ -15,6 +15,6 @@ Lessons
 * [Logging](Logging)
 * [Regular Expressions](Regular-Expressions)
 * [Agile Development with SCRUM](Agile-Development-with-SCRUM)
-
+* [Creating a MongoDB Database](
 Examples
 * [MongoDB Java Example](https://github.com/loriemoffitt/MongoDBJavaExample)
