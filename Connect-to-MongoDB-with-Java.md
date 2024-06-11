@@ -75,5 +75,9 @@ Be sure to change the **<user>:<password>** section to contain the user and pass
 
 ![Edit Run Configuration](https://github.com/loriemoffitt/lessons/blob/main/edit_run_config.jpg)
 
+Run your application.  You should see the list of databases upon success. 
+
+![Successful Run](https://github.com/loriemoffitt/lessons/blob/main/success.jpg)
+
 
 
