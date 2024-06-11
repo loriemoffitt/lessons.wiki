@@ -46,4 +46,4 @@ public class Connection {
 }
 ```
 
-![Connection.java Class](https://github.com/loriemoffitt/blob/main/connection_class.jpg)
+![Connection Class](https://github.com/loriemoffitt/blob/main/connection_class.jpg)
