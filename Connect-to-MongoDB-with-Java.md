@@ -6,11 +6,13 @@ Create a new Java Project in IntelliJ and use Maven Archetype. You can also chan
 
 Locate the pom.xml file and add the MongoDB dependency to your list of dependencies. Add the following dependency to your dependencies section. 
 
-```<dependency>
+```
+<dependency>
         <groupId>org.mongodb</groupId>
         <artifactId>mongodb-driver-sync</artifactId>
         <version>4.7.1</version>
-</dependency>```
+</dependency>
+```
 
 ![pom.xml])[pom.jpg]
 
@@ -24,7 +26,8 @@ Next refresh the Maven project by clicking the refresh button (highlighted below
 
 Create a Connection class below
 
-```package com.mongodb.quickstart;
+```
+package com.mongodb.quickstart;
 
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
@@ -42,5 +45,6 @@ public class Connection {
             databases.forEach(db -> System.out.println(db.toJson()));
         }
     }
-}```
+}
+```
 
