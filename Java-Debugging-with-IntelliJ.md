@@ -2,7 +2,7 @@
 
 * Why debug ? 
   * fix bugs
-  * Analise new code
+  * Analyze new code
   * change execution on the fly
   * add logging
 * From class with main method run->debug
