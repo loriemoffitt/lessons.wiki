@@ -1,41 +1,43 @@
 Create new account for Mongo DB
 
-![Verify Data](https://github.com/loriemoffitt/lessons/blob/main/verify_data.jpg)
+![Verify Data](https://github.com/loriemoffitt/lessons/blob/main/create_account.jpg)
 
 After creating your account and verifying your email address, log into MongoDB.
 
-*image for login screen
+![Login to MongoDB](https://github.com/loriemoffitt/lessons/blob/main/login.jpg)
 
 After logging in you will see the screen below, lets create a new cluster by clicking the "Create Cluster" button in the middle of the screen. 
 
-*image for creating a cluster
+![Create a Cluster](https://github.com/loriemoffitt/lessons/blob/main/create_a_cluster.jpg)
 
-Select Advanced Configuration at the bottom
+Select Advanced Configuration at the bottom of the screen.
 
-*image for advanced config
+![Advanced Config](https://github.com/loriemoffitt/lessons/blob/main/advanced_config2.jpg)
 
-Select the free Shared button at the top.
+Next select the free Shared button at the top.
 
-*image for free_shared
+![Free Shared](https://github.com/loriemoffitt/lessons/blob/main/free_shared.jpg)
 
 Scroll down and make sure M0 Sandbox is selected.  Click "Create Cluster" at the bottom of the screen. 
 
-*image
+![M0 Sandbox](https://github.com/loriemoffitt/lessons/blob/main/m0_sandbox.jpg)
 
 Enter an admin user and password and click "Create User".  
 
-*image
+![Create Admin User](https://github.com/loriemoffitt/lessons/blob/main/create_admin_user.jpg)
 
 Your ip address should already be in the list so you can click "Finish and Close" button at the bottom. 
 
-Click the elipses (...) in the middle of the screen to see the drop down menu and select "Load Sample Dataset". 
+Now, click the ellipses (...) in the middle of the screen to see the drop down menu and select "Load Sample Dataset". 
 
-*image
+![Load Sample Dataset](https://github.com/loriemoffitt/lessons/blob/main/load_sample_data.jpg)
 
 Click the button to load the sample data. 
 
-*image
+![Load Data](https://github.com/loriemoffitt/lessons/blob/main/load_dataset.jpg)
 
 Verify that the sample dataset is loaded by clicking on the "Collections" tab in the center of the screen and browsing the collections. 
 
-*image
+![Verify Data](https://github.com/loriemoffitt/lessons/blob/main/verify_data.jpg)
+
+You are now ready to connect to your data base with a Java application. ![Click here for the next tutorial](https://github.com/loriemoffitt/lessons/blob/main/connect_to_java)
