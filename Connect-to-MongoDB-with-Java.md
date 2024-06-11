@@ -18,7 +18,7 @@ Next refresh the Maven project by clicking the refresh button (highlighted below
 
 Create a Connection class below
 
-'''package com.mongodb.quickstart;
+```package com.mongodb.quickstart;
 
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
@@ -36,5 +36,5 @@ public class Connection {
             databases.forEach(db -> System.out.println(db.toJson()));
         }
     }
-}'''
+}```
 
