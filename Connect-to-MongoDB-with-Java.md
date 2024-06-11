@@ -47,3 +47,7 @@ public class Connection {
 ```
 
 ![Connection Class](https://github.com/loriemoffitt/lessons/blob/main/connection_class.jpg)
+
+Edit the Run configuration to add the mogodb.uri property to the VM 
+
+![Edit Run Configuration](https://github.com/loriemoffitt/lessons/blob/main/edit_run_config.jpg)
