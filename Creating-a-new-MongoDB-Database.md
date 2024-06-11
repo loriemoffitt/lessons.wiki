@@ -1,6 +1,6 @@
 Create new account for Mongo DB
 
-![Verify Data](verify_data.jpg)
+![Verify Data](lesson/verify_data.jpg)
 
 After creating your account and verifying your email address, log into MongoDB.
 
