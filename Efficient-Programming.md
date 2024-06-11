@@ -1,3 +1,5 @@
+_**Notes used during live help session**_
+
 - Benefits
   - more productive
 - keyboard shortcuts
