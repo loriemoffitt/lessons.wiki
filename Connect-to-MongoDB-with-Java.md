@@ -19,6 +19,7 @@ Next refresh the Maven project by clicking the refresh button (highlighted below
 Create a Connection class below
 
 `package com.mongodb.quickstart;`
+
 `import com.mongodb.client.MongoClient;`
 `import com.mongodb.client.MongoClients;`
 `import org.bson.Document;`
