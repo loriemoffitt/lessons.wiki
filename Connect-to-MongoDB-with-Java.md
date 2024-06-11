@@ -14,7 +14,7 @@ Locate the pom.xml file and add the MongoDB dependency to your list of dependenc
 </dependency>
 ```
 
-![pom.xml])[pom.jpg]
+![pom.xml](pom.jpg)
 
 After editing your pom.xml you need to reload your maven project.  If the Maven window is not visible, click the Maven tab on the far right of the screen (highlighted below).  
 
