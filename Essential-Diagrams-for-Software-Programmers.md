@@ -1,3 +1,5 @@
+_**Notes used during live help session**_
+
 * Network Diagram
   * Contains information for dev, test and prod environment
     * Database servers
