@@ -1,6 +1,6 @@
 Create new account for Mongo DB
 
-![Verify Data](https://github.com/loriemoffitt/lessons/blob/main/create_account.jpg)
+![Create Account](https://github.com/loriemoffitt/lessons/blob/main/create_account.jpg)
 
 After creating your account and verifying your email address, log into MongoDB.
 
