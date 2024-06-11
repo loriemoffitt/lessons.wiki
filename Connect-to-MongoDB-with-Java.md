@@ -68,7 +68,7 @@ Edit the Run configuration to add the mogodb.uri property to the VM options.  Fr
 -Dmongodb.uri="mongodb+srv://<user>:<password>@cluster0.xvwd3di.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 ```
 
-Be sure to change the "<user>:<password" section to contain the user and password to your MongoDB database. 
+Be sure to change the "<user>:<password>" section to contain the user and password to your MongoDB database. 
 
 ![Edit Run Configuration](https://github.com/loriemoffitt/lessons/blob/main/edit_run_config.jpg)
 
