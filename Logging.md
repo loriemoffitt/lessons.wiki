@@ -1,3 +1,5 @@
+**_Notes used during live help session_**
+
 Logging 
 
 * How to find logs
