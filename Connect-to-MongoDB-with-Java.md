@@ -16,13 +16,9 @@ Locate the pom.xml file and add the MongoDB dependency to your list of dependenc
 
 ![pom.xml](https://github.com/loriemoffitt/lessons/blob/main/pom.jpg)
 
-After editing your pom.xml you need to reload your maven project.  If the Maven window is not visible, click the Maven tab on the far right of the screen (highlighted below).  
+After editing your pom.xml you need to reload your maven project.  If the Maven window is not visible, click the Maven tab on the far right of the screen (highlighted below). Next refresh the Maven project by clicking the refresh button (highlighted below). 
 
-![Maven tab](https://github.com/loriemoffitt/lessons/blob/main/maven_tab.jpg)
-
-Next refresh the Maven project by clicking the refresh button (highlighted below). 
-
-![Reload Maven](https://github.com/loriemoffitt/lessons/blob/main/reload_maven.jpg)
+![Maven tab](https://github.com/loriemoffitt/lessons/blob/main/maven_tab.jpg)![Reload Maven](https://github.com/loriemoffitt/lessons/blob/main/reload_maven.jpg)
 
 # Create the Connection class
 Create a new java class named Connection like the class below
