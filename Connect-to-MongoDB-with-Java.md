@@ -45,9 +45,31 @@ public class Connection {
     }
 }
 ```
-
 ![Connection Class](https://github.com/loriemoffitt/lessons/blob/main/connection_class.jpg)
 
-Edit the Run configuration to add the mogodb.uri property to the VM 
+
+Obtain your Connection string from MongoDB Atlas: 
+Log into your Atlas Cluster and click "Database" on the left, then click the Connect button in the middle of the screen (shown below). 
+
+![Connect Button](https://github.com/loriemoffitt/lessons/blob/main/connect_button.jpg)
+
+Next, click the "Drivers" button and then copy the connection screen near the bottom. 
+
+![Connection String](https://github.com/loriemoffitt/lessons/blob/main/connection_string.jpg)
+
+
+
+
+Back in IntelliJ
+
+Edit the Run configuration to add the mogodb.uri property to the VM options.  From the top menu select Run->Edit Configurations.  Add a new Application configuration.  Select your main class to be the Connection class we created.  Add a section for VM Options. Enter the following into the VM options field: 
+
+```
+-Dmongodb.uri="mongodb+srv://<user>:<password>@cluster0.xvwd3di.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+```
+
+Be sure to change the "<user>:<password" section to contain the user and password to your MongoDB database. 
 
 ![Edit Run Configuration](https://github.com/loriemoffitt/lessons/blob/main/edit_run_config.jpg)
+
+
