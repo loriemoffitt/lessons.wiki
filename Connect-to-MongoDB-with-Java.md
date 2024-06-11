@@ -1,6 +1,6 @@
 Create a new Java Project in IntelliJ and use Maven Archetype. You can also change your GroupId to set your package structure. 
 
-![<img src="https://github.com/loriemoffitt/lessons/blob/main/new_project.jpg" width="100" />](https://github.com/loriemoffitt/lessons/blob/main/new_project.jpg)
+![New Project](https://github.com/loriemoffitt/lessons/blob/main/new_project.jpg){ width="50%" }
 
 Locate the pom.xml file and add the MongoDB dependency to your list of dependencies. Add the following dependency to your dependencies section. 
 
