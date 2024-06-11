@@ -40,4 +40,5 @@ Verify that the sample dataset is loaded by clicking on the "Collections" tab in
 
 ![Verify Data](https://github.com/loriemoffitt/lessons/blob/main/verify_data.jpg)
 
-You are now ready to connect to your data base with a Java application. ![Click here for the next tutorial](https://github.com/loriemoffitt/lessons/blob/main/connect_to_mongodb_with_java)
+You are now ready to connect to your data base with a Java application. 
+![Click here for the next tutorial](https://github.com/loriemoffitt/lessons/blob/main/connect_to_mongodb_with_java)
