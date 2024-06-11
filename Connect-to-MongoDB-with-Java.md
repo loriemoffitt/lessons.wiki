@@ -2,9 +2,15 @@ Connect to MongoDB with Java in IntelliJ
 
 Create a new Java Project in IntelliJ and use Maven Archetype. You can also change your GroupId to set your package structure. 
 
-![Java Project with Maven Archetype](new_java_project.jpg)
+![Java Project with Maven Archetype](new_project.jpg)
 
-Locate the pom.xml file and add the MongoDB dependency to your list of dependencies. 
+Locate the pom.xml file and add the MongoDB dependency to your list of dependencies. Add the following dependency to your dependencies section. 
+
+```<dependency>
+        <groupId>org.mongodb</groupId>
+        <artifactId>mongodb-driver-sync</artifactId>
+        <version>4.7.1</version>
+</dependency>```
 
 ![pom.xml])[pom.jpg]
 
