@@ -2,7 +2,7 @@ Connect to MongoDB with Java in IntelliJ
 
 Create a new Java Project in IntelliJ and use Maven Archetype. You can also change your GroupId to set your package structure. 
 
-![Java Project with Maven Archetype](new_project.jpg)
+![Java Project with Maven Archetype](https://github.com/loriemoffitt/lessons/blob/main/new_project.jpg)
 
 Locate the pom.xml file and add the MongoDB dependency to your list of dependencies. Add the following dependency to your dependencies section. 
 
@@ -14,15 +14,15 @@ Locate the pom.xml file and add the MongoDB dependency to your list of dependenc
 </dependency>
 ```
 
-![pom.xml](pom.jpg)
+![pom.xml](https://github.com/loriemoffitt/lessons/blob/main/pom.jpg)
 
 After editing your pom.xml you need to reload your maven project.  If the Maven window is not visible, click the Maven tab on the far right of the screen (highlighted below).  
 
-![Maven tab](maven_tab.jpg)
+![Maven tab](https://github.com/loriemoffitt/lessons/blob/main/maven_tab.jpg)
 
 Next refresh the Maven project by clicking the refresh button (highlighted below). 
 
-![Reload Maven](reload_maven.jpg)
+![Reload Maven](https://github.com/loriemoffitt/lessons/blob/main/reload_maven.jpg)
 
 Create a Connection class below
 
