@@ -46,4 +46,4 @@ public class Connection {
 }
 ```
 
-![Connection Class](https://github.com/loriemoffitt/blob/main/connection_class.jpg)
+![Connection Class](https://github.com/loriemoffitt/lessons/blob/main/connection_class.jpg)
